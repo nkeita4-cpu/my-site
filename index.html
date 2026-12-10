@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keita Noguchi | 自己紹介</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --accent: #0f4c81;
+      --accent-hover: #0a355c;
+      --tag-bg: #f1f5f9;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.75;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      padding: 2.5rem 2rem;
+      border: 1px solid var(--border);
+    }
+
+    /* プロフィールヘッダー */
+    .profile-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #e2e8f0;
+      margin-bottom: 1rem;
+      border: 3px solid var(--accent);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .role-badge {
+      display: inline-block;
+      background-color: #e0f2fe;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      color: var(--text-sub);
+      font-size: 0.95rem;
+    }
+
+    /* セクション共通 */
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+      color: var(--text-main);
+      letter-spacing: 0.03em;
+    }
+
+    p {
+      margin-bottom: 0.75rem;
+    }
+
+    /* タグリスト */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .tag-list li {
+      background-color: var(--tag-bg);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* リンクボタン */
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.6rem 1.4rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background-color: #f1f5f9;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      font-size: 0.8rem;
+      color: var(--text-sub);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 1.75rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- ヘッダー部分 -->
+    <header class="profile-header">
+      <img src="https://placehold.co/150x150/0f4c81/ffffff?text=KN" alt="Keita Noguchi" class="avatar">
+      <div><span class="role-badge">大阪在住 / 情シス</span></div>
+      <h1>Keita Noguchi</h1>
+      <p class="tagline">大阪を拠点に活動する情シス担当・猫好き</p>
+    </header>
+
+    <!-- 自己紹介 -->
+    <section>
+      <h2>About Me</h2>
+      <p>
+        大阪に住んでいるKeita Noguchiです。普段は情報システムまわりに関わりながら、気ままな日々を送っています。
+      </p>
+      <p>
+        猫が大好きで、猫を見かけると思わず足を止めてしまいます。シンプルで心地よいものを好みます。
+      </p>
+    </section>
+
+    <!-- 好きなもの・関心事 -->
+    <section>
+      <h2>Likes</h2>
+      <ul class="tag-list">
+        <li>猫</li>
+        <li>大阪</li>
+        <li>情報システム</li>
+        <li>テクノロジー</li>
+      </ul>
+    </section>
+
+    <!-- リンク -->
+    <section>
+      <h2>Links</h2>
+      <div class="links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">X</a>
+        <a href="mailto:example@example.com" class="btn btn-outline">Contact</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Keita Noguchi
+    </footer>
+  </main>
+
+</body>
+</html>
